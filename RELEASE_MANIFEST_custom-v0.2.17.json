@@ -1,0 +1,25 @@
+{
+  "version": "custom-v0.2.17",
+  "backend": {
+    "source": "a6eeb5c4e3a13903a1e73eb44c0db2436b0b3f5f",
+    "image": "ghcr.io/fourgetu/remnawave-backend:custom-v0.2.17",
+    "digest": "sha256:144bf7ff1014b55dacd8bd19afe83d6906f0690b31d99e53bdb5649ad0c0450e",
+    "platforms": {
+      "linux/amd64": "sha256:591bdf076511d0c2f58baac9fb1ccfea1094661a3f0ddb991037d294bacaba10",
+      "linux/arm64": "sha256:a6667dd2ef3035a4b40f8e0c09de046a914b4752061a4837df8e5aacf56b5824"
+    }
+  },
+  "frontend": {
+    "source": "5a1302f7eeb4764a8966aecb883dcc03f35779d2",
+    "version": "custom-v0.2.17",
+    "asset": "remnawave-frontend.zip",
+    "sha256": "c4169f38fca2330ff158d270acb4f40add993371e06eacf5bdff2e9956744f54"
+  },
+  "node": {
+    "source": "89049ca93f172c094abc9ae1c27b914693c47cff",
+    "version": "custom-v0.2.15",
+    "image": "ghcr.io/fourgetu/remnawave-node:custom-v0.2.15",
+    "digest": "sha256:8c83356b4079780264b2ab7292c4910a279177387875652ec4ddd66e297c99ba"
+  },
+  "databaseMigrationsAdded": false
+}
